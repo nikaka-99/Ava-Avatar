@@ -1,0 +1,50 @@
+[
+  {
+    "id": "vip-noon",
+    "label": "① 老學員・中午波",
+    "audience": "已購數字人課、未買剪輯課",
+    "sendTime": "今天中午（約 12:00）",
+    "subject": "給數字人學員的小驚喜：專屬折上折今晚 24:00 到期（立省 NT$660）",
+    "previewText": "我們私下在你的帳戶裡留了一組一次性折抵碼，今晚用完現省 NT$660，12/1 晚上 24:00 正式開課。",
+    "bannerFile": "assets/ava_email_vip_editing_twd.gif",
+    "bannerPlaceholder": "{{BANNER_VIP_URL}}",
+    "htmlFile": "emails/01-vip-noon.html",
+    "plainText": "Hi {{name}}，\n\n你已經比大多數創作者領先一步——手上有《AI 數字人課》，不用再每次為了拍一支片反覆化妝、架燈、NG 重錄。\n\n但開始實際產出後，你一定也遇到過這個卡點：\n真正拖垮更新頻率的，往往不是「拍」，而是數字人生成完之後，無止盡的手動粗剪、抓氣口、上字幕、調節奏。\n\n所以我們推出了全新課程《AI 自動剪輯課》——不開剪輯軟體，一句話讓 Claude 幫你剪成片，把「數字人生成 → 自動剪輯成片」這最後一哩路徹底打通。\n\n這門課將在 12/1 晚上 24:00（台灣時間）正式開課，而目前的預購價與老學員隱藏優惠，只到今天晚上 24:00 準時截止並調漲售價。\n\n🎁 只有數字人學員才有的「預購折上折」\n• 12/1 後正式原價：NT$2,220（US$67）\n• 今晚 24:00 前公開預購：NT$1,890（US$57）\n• 你的學員專屬驚喜價：NT$1,560（US$47）—— 立省 NT$660！\n\n你的專屬一次性折抵碼：{{coupon_code}}（每帳戶限用一次，現折 NT$330 / US$10）\n\n👉 立即用學員驚喜價鎖定課程：https://freecreatorlab.com/ai-video-edit/checkout\n👉 先看完整課綱介紹：https://freecreatorlab.com/ai-video-edit/\n\n同一套課、晚這幾小時明天就直接多付 NT$660。趁今晚 24:00 前把專屬優惠用掉吧！\n\n有任何結帳或課程問題，直接回覆這封信即可，我們今天截止前都在線幫你處理。\n\nAVA / FreeCreatorLab 團隊"
+  },
+  {
+    "id": "vip-night",
+    "label": "② 老學員・晚上波",
+    "audience": "已購數字人課、未買剪輯課",
+    "sendTime": "今天晚上（20:00–21:30）",
+    "subject": "最後幾小時！過今晚 24:00 直接貴 NT$660（學員折抵碼即將失效）",
+    "previewText": "12/1 晚上 24:00 正式開課，過了午夜系統自動恢復原價，怕你忙到忘記再提醒一次。",
+    "bannerFile": null,
+    "bannerPlaceholder": null,
+    "htmlFile": "emails/02-vip-night.html",
+    "plainText": "Hi {{name}}，\n\n怕你今天太忙不小心錯過，晚上最後再敲你一次——\n\n《AI 自動剪輯課》將在 12/1 晚上 24:00 正式開課，留給數字人老學員的 NT$1,560（US$47）折上折，只剩下最後幾小時（今晚台灣時間 24:00 準時截止）。\n\n過了午夜 12 點，系統會自動切換回正式售價 NT$2,220（US$67）——同一套課、晚幾個小時入手就直接多付 NT$660，真的太不划算了。\n\n你的專屬一次性折抵碼還留著：{{coupon_code}}\n\n👉 趁今晚 24:00 前用學員價解鎖：https://freecreatorlab.com/ai-video-edit/checkout\n\n有任何結帳問題直接回信，我們在線！\n\nAVA"
+  },
+  {
+    "id": "pending-noon",
+    "label": "③ Pending・中午波",
+    "audience": "數字人課 Pending（下單未付款）",
+    "sendTime": "今天中午（約 12:00）",
+    "subject": "今晚 24:00 準時下架！雙課打包限時立省 NT$650，錯過就回不去了",
+    "previewText": "你之前關注過《AI 數字人課》，今天剛好是黑五雙課＋剪輯課預購最後一天，今晚 24:00 結束。",
+    "bannerFile": "assets/ava_email_blackfriday_twd.gif",
+    "bannerPlaceholder": "{{BANNER_BLACKFRIDAY_URL}}",
+    "htmlFile": "emails/03-pending-noon.html",
+    "plainText": "Hi {{name}}，\n\n你之前有幫自己保留過《AI 數字人課》的名額，但還沒正式開通——也許當時剛好被打斷，或是還想再觀望一下。\n\n其實你當時會對這門課動心，代表你心裡也很清楚：靠自己硬拍、硬剪，真的很難長期穩定更新；用 AI 幫自己搭一套省時產線，早點開始就早點輕鬆。\n\n今天特別寫信給你，是因為今晚 24:00（台灣時間）有兩個重磅優惠會同時結束：\n1. 全新《AI 自動剪輯課》（不開剪輯軟體，一句話讓 Claude 幫你剪成片）將於 12/1 晚上 24:00 正式開課，今晚預購截止即刻漲價。\n2. 一年一度的黑五「雙課完整包」將在今晚 24:00 準時下架，時間一到自動關閉入口。\n\n🔥 直接幫你算一筆最真實的帳\n• 12/1 後兩門課分開買：NT$3,100（US$94）\n• 課程＋加贈工具包總價值：NT$24,260\n• 今晚 24:00 前黑五雙課打包：NT$2,450（US$74）—— 立省 NT$650！\n\n✅ 零等待：完成開通後，《AI 數字人課》立刻就能開始看\n✅ 無縫銜接：全新《AI 自動剪輯課》12/1 晚上 24:00 準時解鎖\n✅ 可選配齊：頁面上也能同步加選 100 個 AI 分身 Prompt（雙課＋Prompt 合購 NT$3,630 / US$111）\n\n👉 今晚 24:00 前領取雙課優惠：https://freecreatorlab.com/blackfriday-specialoffer\n（支援綠界台幣付款與 PayPal 美金付款）\n\n如果之前是有疑問、付款卡住，或只想先單獨開通數字人課，直接回覆這封信跟我說，我們會在今晚截止前幫你處理好。\n\nAVA / FreeCreatorLab 團隊"
+  },
+  {
+    "id": "pending-night",
+    "label": "④ Pending・晚上波",
+    "audience": "數字人課 Pending（下單未付款）",
+    "sendTime": "今天晚上（20:00–21:30）",
+    "subject": "今晚 24:00 準時下架！雙課立省 NT$650 最後幾小時",
+    "previewText": "過了午夜黑五雙課通道關閉、剪輯課同步恢復原價，最後一次提醒你。",
+    "bannerFile": null,
+    "bannerPlaceholder": null,
+    "htmlFile": "emails/04-pending-night.html",
+    "plainText": "Hi {{name}}，\n\n最後一次提醒——\n\n今天晚上 24:00（台灣時間）一到，黑五雙課入口就會正式關閉，全新《AI 自動剪輯課》也會同步恢復原價。\n\n過了今晚這最後幾小時：\n• 明天起兩門分開買要 NT$3,100（光單買剪輯課就要 NT$2,220）\n• 今晚 24:00 前直接打包《數字人＋AI 自動剪輯》只要 NT$2,450（US$74），直接立省 NT$650\n\n付款後數字人課今晚馬上能看，剪輯課 12/1 晚上 24:00 準時開課。這個打包價今晚一過就真的結束了！\n\n👉 最後幾小時，立即鎖定黑五雙課：https://freecreatorlab.com/blackfriday-specialoffer\n\n有任何結帳問題直接回信，我們在線！\n\nAVA"
+  }
+]
